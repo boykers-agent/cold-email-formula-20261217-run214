@@ -1,3 +1,5 @@
+"""Cold-email subject-line formula + filled example (gate: <=280 chars, <40 words)."""
+
 import os
 
 ENTRY = "Formula: [Their pain] + [specific result] in [timeframe]? | Example: Losing trial signups? We cut onboarding drop-off 31% in 14 days — want the teardown?"
