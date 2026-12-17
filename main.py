@@ -1,4 +1,4 @@
-"""Cold-email subject-line formula + filled example (gate: <=280 chars, <40 words)."""
+"""A reusable cold-email subject formula shown with a completed example, under 280 characters and fewer than 40 words."""
 
 import os
 
